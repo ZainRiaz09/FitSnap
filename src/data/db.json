@@ -1,0 +1,621 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "title": "Ethereal Elegance",
+      "price": "329",
+      "image": "Elegance.png",
+      "images": [
+        "Elegance.png",
+        "Elegance-1.png"
+      ],
+      "color_variants": [
+        {
+          "color": "default",
+          "swatch": "#d4c8bb",
+          "image_url": "Elegance.png"
+        },
+        {
+          "color": "black",
+          "swatch": "#111111",
+          "image_url": "Elegance-black.png"
+        }
+      ],
+      "category": "PARTY WEAR",
+      "description": "Floor-sweeping evening piece with sculptural drape - made for candlelit rooms, cameras, and quiet luxury."
+    },
+    {
+      "id": "2",
+      "title": "Summer Zest Embroidered Kurti",
+      "price": "249",
+      "image": "kurti2.png",
+      "images": [
+        "kurti2.png",
+        "kurti2-2.png"
+      ],
+      "color_variants": [
+        {
+          "color": "default",
+          "swatch": "#c9b082",
+          "image_url": "kurti2.png"
+        },
+        {
+          "color": "black",
+          "swatch": "#111111",
+          "image_url": "kurti2-black.png"
+        }
+      ],
+      "category": "CASUAL WEAR",
+      "description": "Sun-washed kurti with playful embroidery - breathable color for markets, lunches, and long summer days."
+    },
+    {
+      "id": "3",
+      "title": "PJ Set",
+      "price": "199",
+      "image": "pj.png",
+      "images": [
+        "pj.png",
+        "pj-1.png"
+      ],
+      "color_variants": [
+        {
+          "color": "default",
+          "swatch": "#d4c8bb",
+          "image_url": "pj.png"
+        },
+        {
+          "color": "black",
+          "swatch": "#111111",
+          "image_url": "pj-1-black.png"
+        }
+      ],
+      "category": "CASUAL WEAR",
+      "description": "Coordinated PJ set in soft fabric with tailored piping - rest-day polish that still feels like a retreat."
+    },
+    {
+      "id": "4",
+      "title": "Midnight Elegance",
+      "price": "450",
+      "image": "chiffon.png",
+      "images": [
+        "chiffon.png",
+        "chiffon-1.png",
+        "chiffon-2.png"
+      ],
+      "color_variants": [
+        {
+          "color": "default",
+          "swatch": "#8f7a72",
+          "image_url": "chiffon.png"
+        },
+        {
+          "color": "black",
+          "swatch": "#111111",
+          "image_url": "chiffon-black.png"
+        }
+      ],
+      "category": "TRADITIONAL WEAR",
+      "description": "Sheer-tiered chiffon in deep tones - movement and mist for formal teas and moonlit occasions."
+    },
+    {
+      "id": "5",
+      "title": "Urban Elegance Skirt Set",
+      "price": "180",
+      "image": "skirt.png",
+      "images": [
+        "skirt.png",
+        "skirt-1.png",
+        "skirt-2.png"
+      ],
+      "color_variants": [
+        {
+          "color": "default",
+          "swatch": "#c0b4a7",
+          "image_url": "skirt.png"
+        },
+        {
+          "color": "black",
+          "swatch": "#111111",
+          "image_url": "skirt-black.png"
+        }
+      ],
+      "category": "FORMAL WEAR",
+      "description": "Modern skirt co-ord with sharp proportion - from gallery openings to rooftop dinners without a wardrobe change."
+    },
+    {
+      "id": "6",
+      "title": "Chiffon Long Frock",
+      "price": "299",
+      "image": "lalic.png",
+      "images": [
+        "lalic.png",
+        "lalic-1.png"
+      ],
+      "color_variants": [
+        {
+          "color": "default",
+          "swatch": "#d7c6af",
+          "image_url": "lalic.png"
+        },
+        {
+          "color": "black",
+          "swatch": "#111111",
+          "image_url": "lalic-black.png"
+        }
+      ],
+      "category": "PARTY WEAR",
+      "description": "Light chiffon long frock with refined detailing - fluid length for evenings and celebrations."
+    },
+    {
+      "id": "10",
+      "title": "Royal Pink Frok",
+      "price": "350",
+      "image": "pinkfrok.png",
+      "images": [
+        "pinkfrok.png",
+        "pinkfrok-1.png",
+        "pinkfrok-2.png"
+      ],
+      "color_variants": [
+        {
+          "color": "default",
+          "swatch": "#d58aa0",
+          "image_url": "pinkfrok.png"
+        },
+        {
+          "color": "black",
+          "swatch": "#111111",
+          "image_url": "pinkfrok-black.png"
+        }
+      ],
+      "category": "TRADITIONAL WEAR",
+      "description": "Tiered frok in vivid pink with ornate accents - statement traditional wear for weddings and festive calendars."
+    },
+    {
+      "id": "11",
+      "title": "Embellished Maksi",
+      "price": "180",
+      "image": "Premium.png",
+      "images": [
+        "Premium.png",
+        "Premium-1.png",
+        "Premium-2.png"
+      ],
+      "color_variants": [
+        {
+          "color": "default",
+          "swatch": "#b99c71",
+          "image_url": "Premium.png"
+        },
+        {
+          "color": "black",
+          "swatch": "#111111",
+          "image_url": "Premium-black.png"
+        }
+      ],
+      "category": "TRADITIONAL WEAR",
+      "description": "Embellished maksi with controlled shine and a structured bodice - grandeur that still lets you move comfortably."
+    },
+    {
+      "id": "12",
+      "title": "Classic Lehnga",
+      "price": "550",
+      "image": "lehnga.png",
+      "images": [
+        "lehnga.png",
+        "lehnga-1.png",
+        "lehnga-2.png"
+      ],
+      "color_variants": [
+        {
+          "color": "default",
+          "swatch": "#ae8c58",
+          "image_url": "lehnga.png"
+        },
+        {
+          "color": "black",
+          "swatch": "#111111",
+          "image_url": "lehnga-black.png"
+        }
+      ],
+      "category": "TRADITIONAL WEAR",
+      "description": "Layered lehnga with rich volume and a timeless silhouette - the reception look you will wear on repeat."
+    },
+    {
+      "id": "13",
+      "title": "Midnight Tuxedo",
+      "price": "499",
+      "image": "greylong.png",
+      "images": [
+        "greylong.png",
+        "greylong-2.png",
+        "greylong-3.png"
+      ],
+      "color_variants": [
+        {
+          "color": "default",
+          "swatch": "#6c737b",
+          "image_url": "greylong.png"
+        },
+        {
+          "color": "black",
+          "swatch": "#111111",
+          "image_url": "greylong-black.png"
+        }
+      ],
+      "category": "FORMAL WEAR",
+      "description": "Tailored midnight tux with satin lapels - sharp lines for galas, dinners, and black-tie evenings."
+    },
+    {
+      "id": "14",
+      "title": "White Blazer",
+      "price": "145",
+      "image": "white.png",
+      "images": [
+        "white.png",
+        "white-2.png",
+        "white-3.png"
+      ],
+      "color_variants": [
+        {
+          "color": "default",
+          "swatch": "#f1f1ef",
+          "image_url": "white.png"
+        },
+        {
+          "color": "black",
+          "swatch": "#111111",
+          "image_url": "white-black.png"
+        }
+      ],
+      "category": "FORMAL WEAR",
+      "description": "Crisp white blazer with a relaxed structure - pairs with denim or tailored trousers for elevated daytime dressing."
+    },
+    {
+      "id": "15",
+      "title": "Charcoal Wool Blazer",
+      "price": "275",
+      "image": "blue.png",
+      "images": [
+        "blue.png",
+        "blue-2.png",
+        "blue-3.png"
+      ],
+      "color_variants": [
+        {
+          "color": "default",
+          "swatch": "#4f78a7",
+          "image_url": "blue.png"
+        },
+        {
+          "color": "black",
+          "swatch": "#111111",
+          "image_url": "blue-black.png"
+        }
+      ],
+      "category": "FORMAL WEAR",
+      "description": "Deep charcoal wool blazer - warm enough for commutes, polished enough for after-work plans."
+    },
+    {
+      "id": "16",
+      "title": "Linen Day Dress",
+      "price": "120",
+      "image": "kurti1.png",
+      "images": [
+        "kurti1.png",
+        "kurti1-2.png"
+      ],
+      "color_variants": [
+        {
+          "color": "default",
+          "swatch": "#b8aa91",
+          "image_url": "kurti1.png"
+        },
+        {
+          "color": "black",
+          "swatch": "#111111",
+          "image_url": "kurti1-black.png"
+        }
+      ],
+      "category": "CASUAL WEAR",
+      "description": "Light linen dress with an airy line - effortless for warm days, markets, and weekend travel."
+    },
+    {
+      "id": "17",
+      "title": "Minimalist Tunic",
+      "price": "95",
+      "image": "kurti4.png",
+      "images": [
+        "kurti4.png",
+        "kurti4-2.png"
+      ],
+      "color_variants": [
+        {
+          "color": "default",
+          "swatch": "#9f9483",
+          "image_url": "kurti4.png"
+        },
+        {
+          "color": "black",
+          "swatch": "#111111",
+          "image_url": "kurti4-black.png"
+        }
+      ],
+      "category": "CASUAL WEAR",
+      "description": "Minimal tunic with quiet detailing - the easy piece that still feels considered."
+    },
+    {
+      "id": "18",
+      "title": "Knitted Cardigan",
+      "price": "110",
+      "image": "kurti3.png",
+      "images": [
+        "kurti3.png",
+        "kurti3-2.png"
+      ],
+      "color_variants": [
+        {
+          "color": "default",
+          "swatch": "#8b7e73",
+          "image_url": "kurti3.png"
+        },
+        {
+          "color": "black",
+          "swatch": "#111111",
+          "image_url": "kurti3-black.png"
+        }
+      ],
+      "category": "CASUAL WEAR",
+      "description": "Cozy knit with clean edges - layer over dresses or tees when the evening cools."
+    },
+    {
+      "id": "19",
+      "title": "Sequined Bodycon Dress",
+      "price": "299",
+      "image": "blackbodycon.png",
+      "images": [
+        "blackbodycon.png",
+        "blackbodycon-1.png",
+        "blackbodycon-2.png"
+      ],
+      "color_variants": [
+        {
+          "color": "default",
+          "swatch": "#1b1b1b",
+          "image_url": "blackbodycon.png"
+        },
+        {
+          "color": "black",
+          "swatch": "#000000",
+          "image_url": "blackbodycon.png"
+        }
+      ],
+      "category": "PARTY WEAR",
+      "description": "Sequined bodycon that catches every light - built for celebrations that run past midnight."
+    },
+    {
+      "id": "20",
+      "title": "Emerald Velvet Wrap",
+      "price": "380",
+      "image": "redvelvet.png",
+      "images": [
+        "redvelvet.png",
+        "redvelvet-1.png",
+        "redvelvet-2.png"
+      ],
+      "color_variants": [
+        {
+          "color": "default",
+          "swatch": "#8e2a3b",
+          "image_url": "redvelvet.png"
+        },
+        {
+          "color": "black",
+          "swatch": "#111111",
+          "image_url": "redvelvet-black.png"
+        }
+      ],
+      "category": "PARTY WEAR",
+      "description": "Jewel-toned velvet wrap with a plush drape - winter parties and formal tables alike."
+    },
+    {
+      "id": "21",
+      "title": "Ivory Satin Blouse",
+      "price": "420",
+      "image": "Silk.png",
+      "images": [
+        "Silk.png",
+        "Silk-1.png",
+        "Silk-2.png"
+      ],
+      "color_variants": [
+        {
+          "color": "default",
+          "swatch": "#efe7d7",
+          "image_url": "Silk.png"
+        },
+        {
+          "color": "black",
+          "swatch": "#111111",
+          "image_url": "Silk-black.png"
+        }
+      ],
+      "category": "PARTY WEAR",
+      "description": "Ivory satin blouse with liquid movement - elevates skirts, trousers, or layered under tailoring."
+    }
+  ],
+  "orders": [
+    {
+      "id": "b6a3",
+      "data": {
+        "emailAddress": "khalidshamaim@gmail.com",
+        "firstName": "Syeda",
+        "lastName": "Fatima",
+        "company": "N/A",
+        "address": "646M khayaban e ameen lahore",
+        "apartment": "N/A",
+        "city": "Lahore",
+        "country": "Pakistan",
+        "region": "N/A",
+        "postalCode": "N/A",
+        "phone": "03209467807",
+        "paymentType": "cod",
+        "cardNumber": "N/A",
+        "nameOnCard": "Syeda Fatima",
+        "expirationDate": "N/A",
+        "cvc": "N/A"
+      },
+      "products": [
+        {
+          "id": "15",
+          "title": "Charcoal Wool Blazer",
+          "price": "275",
+          "image": "NavyBlazer.png",
+          "quantity": 1,
+          "stock": true
+        }
+      ],
+      "subtotal": 280,
+      "orderStatus": "Processing",
+      "orderDate": "2026-03-05T16:29:40.067Z"
+    },
+    {
+      "id": "2c80",
+      "data": {
+        "emailAddress": "amna@786gmail.com",
+        "firstName": "Amna",
+        "lastName": "khalid",
+        "company": "N/A",
+        "address": "234m Model Town ",
+        "apartment": "N/A",
+        "city": "Islamabad",
+        "country": "Pakistan",
+        "region": "N/A",
+        "postalCode": "N/A",
+        "phone": "03367894223",
+        "paymentType": "cod",
+        "cardNumber": "N/A",
+        "nameOnCard": "Amna khalid",
+        "expirationDate": "N/A",
+        "cvc": "N/A"
+      },
+      "products": [
+        {
+          "id": "13",
+          "title": "Midnight Tuxedo",
+          "price": "499",
+          "image": "greysuit.png",
+          "quantity": 1,
+          "stock": true
+        }
+      ],
+      "subtotal": 504,
+      "orderStatus": "Processing",
+      "orderDate": "2026-03-05T16:39:21.842Z"
+    },
+    {
+      "id": "24c1",
+      "data": {
+        "emailAddress": "khalidshamaim@gmail.com",
+        "firstName": "Syeda",
+        "lastName": "Fatima",
+        "company": "N/A",
+        "address": "646M khayaban e ameen lahore",
+        "apartment": "N/A",
+        "city": "Lahore",
+        "country": "Pakistan",
+        "region": "N/A",
+        "postalCode": "N/A",
+        "phone": "+923209467807",
+        "paymentType": "cod",
+        "cardNumber": "N/A",
+        "nameOnCard": "Syeda Fatima",
+        "expirationDate": "N/A",
+        "cvc": "N/A"
+      },
+      "products": [
+        {
+          "id": "20",
+          "title": "Emerald Velvet Wrap",
+          "price": "380",
+          "image": "redvelvet.png",
+          "quantity": 1,
+          "stock": true
+        }
+      ],
+      "subtotal": 385,
+      "orderStatus": "Processing",
+      "orderDate": "2026-03-05T16:40:34.882Z"
+    },
+    {
+      "id": "LM-3597",
+      "userEmail": "khalidshamaim@gmail.com",
+      "orderDate": "2026-03-05T16:54:48.800Z",
+      "products": [
+        {
+          "id": 5,
+          "title": "Urban Elegance Skirt Set",
+          "price": "180",
+          "image": "skirt.png",
+          "quantity": 2,
+          "stock": true
+        }
+      ],
+      "total": 370,
+      "customerDetails": {
+        "firstName": "Syeda",
+        "lastName": "Fatima",
+        "emailAddress": "khalidshamaim@gmail.com",
+        "address": "646M khayaban e ameen lahore",
+        "city": "Lahore"
+      }
+    },
+    {
+      "id": "LM-3506",
+      "userEmail": "khalidshamaim@gmail.com",
+      "orderDate": "2026-03-05T16:55:52.109Z",
+      "products": [
+        {
+          "id": 10,
+          "title": "Royal Pink Gharara",
+          "price": "350",
+          "image": "pink.png",
+          "quantity": 1,
+          "stock": true
+        }
+      ],
+      "total": 360,
+      "customerDetails": {
+        "firstName": "Syeda",
+        "lastName": "Fatima",
+        "emailAddress": "khalidshamaim@gmail.com",
+        "address": "646M khayaban e ameen lahore",
+        "city": "Lahore"
+      }
+    },
+    {
+      "id": "LM-AN2VWK",
+      "userEmail": "ahmad@gmail.com",
+      "orderDate": "2026-03-05T17:01:29.725Z",
+      "products": [
+        {
+          "id": 11,
+          "title": "Embroidered Kurta",
+          "price": "180",
+          "image": "shalwar.png",
+          "quantity": 1,
+          "stock": true
+        }
+      ],
+      "total": 190,
+      "customerDetails": {
+        "firstName": "ahmad",
+        "lastName": "shahzad",
+        "emailAddress": "ahmad@gmail.com",
+        "address": "135 ",
+        "city": "mirpur ajk"
+      }
+    }
+  ],
+  "users": []
+}

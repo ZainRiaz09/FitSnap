@@ -1,0 +1,298 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ==========================================================================
+   FitSnap — Design Tokens
+   Single source of truth for color, elevation, radius, and motion.
+   Tailwind reads these through `tailwind.config.js`.
+   ========================================================================== */
+
+@layer base {
+  :root {
+    /* Surfaces */
+    --lm-bg: 255 255 255;
+    --lm-bg-subtle: 248 249 250;
+    --lm-bg-muted: 241 243 245;
+    --lm-surface: 255 255 255;
+    --lm-surface-raised: 255 255 255;
+    --lm-inverse: 14 15 18;
+
+    /* Text */
+    --lm-text: 16 17 20;
+    --lm-text-secondary: 74 79 88;
+    --lm-text-muted: 133 139 149;
+    --lm-text-inverse: 250 250 251;
+
+    /* Lines */
+    --lm-border: 232 234 238;
+    --lm-border-strong: 214 217 223;
+
+    /* Brand — indigo sampled from the FitSnap app mark */
+    --lm-brand: 67 56 232;
+    --lm-brand-strong: 51 40 199;
+    --lm-brand-soft: 238 238 254;
+    --lm-brand-contrast: 255 255 255;
+
+    /* Secondary — warm couture blush, used sparingly for editorial accents */
+    --lm-accent: 199 106 128;
+    --lm-accent-soft: 253 241 244;
+
+    /* Status */
+    --lm-success: 22 145 106;
+    --lm-success-soft: 233 249 243;
+    --lm-warning: 181 121 24;
+    --lm-warning-soft: 254 246 230;
+    --lm-danger: 199 55 65;
+    --lm-danger-soft: 254 240 241;
+
+    /* Focus */
+    --lm-ring: 67 56 232;
+
+    /* Elevation */
+    --lm-shadow-xs: 0 1px 2px rgba(16, 17, 20, 0.05);
+    --lm-shadow-sm: 0 1px 3px rgba(16, 17, 20, 0.06), 0 1px 2px rgba(16, 17, 20, 0.04);
+    --lm-shadow-md: 0 4px 16px -4px rgba(16, 17, 20, 0.1), 0 2px 6px -2px rgba(16, 17, 20, 0.05);
+    --lm-shadow-lg: 0 16px 40px -12px rgba(16, 17, 20, 0.16), 0 4px 12px -4px rgba(16, 17, 20, 0.06);
+    --lm-shadow-xl: 0 32px 64px -20px rgba(16, 17, 20, 0.22), 0 8px 20px -8px rgba(16, 17, 20, 0.08);
+    --lm-shadow-brand: 0 12px 32px -12px rgba(67, 56, 232, 0.5);
+
+    /* Layout */
+    --lm-header-height: 4rem;
+  }
+
+  @media (min-width: 1024px) {
+    :root {
+      --lm-header-height: 4.5rem;
+    }
+  }
+
+  * {
+    border-color: rgb(var(--lm-border));
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+    /* Anchors and scroll-into-view clear the sticky header */
+    scroll-padding-top: calc(var(--lm-header-height) + 1rem);
+  }
+
+  body {
+    margin: 0;
+    background-color: rgb(var(--lm-bg));
+    color: rgb(var(--lm-text));
+    font-family: "DM Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    color: rgb(var(--lm-text));
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+    text-wrap: balance;
+  }
+
+  /* Visible, consistent keyboard focus everywhere */
+  :focus-visible {
+    outline: 2px solid rgb(var(--lm-ring));
+    outline-offset: 2px;
+    border-radius: 0.375rem;
+  }
+
+  ::selection {
+    background-color: rgb(var(--lm-brand) / 0.16);
+  }
+
+  img,
+  video,
+  canvas,
+  svg {
+    display: block;
+    max-width: 100%;
+  }
+
+  input,
+  textarea,
+  select,
+  button {
+    font: inherit;
+    color: inherit;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/* ==========================================================================
+   Reusable composition classes
+   ========================================================================== */
+
+@layer components {
+  .lm-container {
+    @apply mx-auto w-full max-w-[1280px] px-4 sm:px-6 lg:px-8;
+  }
+
+  .lm-container-wide {
+    @apply mx-auto w-full max-w-[1440px] px-4 sm:px-6 lg:px-8;
+  }
+
+  /* Section rhythm — one vertical scale for the whole product */
+  .lm-section {
+    @apply py-14 sm:py-20 lg:py-24;
+  }
+
+  .lm-section-tight {
+    @apply py-10 sm:py-14 lg:py-16;
+  }
+
+  .lm-eyebrow {
+    @apply inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.14em] text-brand;
+  }
+
+  .lm-display {
+    @apply font-display text-4xl leading-[1.08] tracking-[-0.03em] sm:text-5xl lg:text-6xl;
+  }
+
+  .lm-heading-1 {
+    @apply text-3xl font-semibold leading-tight tracking-[-0.025em] sm:text-4xl lg:text-[2.75rem];
+  }
+
+  .lm-heading-2 {
+    @apply text-2xl font-semibold leading-tight tracking-[-0.02em] sm:text-3xl lg:text-[2rem];
+  }
+
+  .lm-heading-3 {
+    @apply text-lg font-semibold tracking-[-0.015em] sm:text-xl;
+  }
+
+  .lm-body {
+    @apply text-base leading-relaxed text-secondary;
+  }
+
+  .lm-body-sm {
+    @apply text-sm leading-relaxed text-secondary;
+  }
+
+  .lm-label {
+    @apply text-sm font-medium text-primary;
+  }
+
+  .lm-helper {
+    @apply text-xs leading-relaxed text-muted;
+  }
+
+  /* Soft ambient gradient used behind hero / AI moments */
+  .lm-aurora {
+    background-image:
+      radial-gradient(60% 60% at 15% 10%, rgb(var(--lm-brand) / 0.1), transparent 70%),
+      radial-gradient(50% 50% at 85% 0%, rgb(var(--lm-accent) / 0.1), transparent 70%),
+      radial-gradient(70% 70% at 50% 100%, rgb(var(--lm-brand) / 0.05), transparent 70%);
+  }
+
+  .lm-grid-lines {
+    background-image:
+      linear-gradient(to right, rgb(var(--lm-border) / 0.6) 1px, transparent 1px),
+      linear-gradient(to bottom, rgb(var(--lm-border) / 0.6) 1px, transparent 1px);
+    background-size: 64px 64px;
+    mask-image: radial-gradient(ellipse 70% 60% at 50% 40%, #000 30%, transparent 100%);
+    -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 40%, #000 30%, transparent 100%);
+  }
+
+  .lm-text-gradient {
+    @apply bg-gradient-to-r from-brand via-[#8b6bf0] to-accent bg-clip-text text-transparent;
+  }
+
+  /* Skeleton shimmer */
+  .lm-skeleton {
+    @apply relative overflow-hidden rounded-lg bg-muted;
+  }
+
+  .lm-skeleton::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    transform: translateX(-100%);
+    background-image: linear-gradient(
+      90deg,
+      transparent,
+      rgb(255 255 255 / 0.65),
+      transparent
+    );
+    animation: lm-shimmer 1.6s infinite;
+  }
+
+  /* Reveal wipe played on the Virtual Studio garment canvas after a warp */
+  .lm-garment-reveal {
+    animation: lm-garment-reveal 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .lm-scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: rgb(var(--lm-border-strong)) transparent;
+  }
+
+  .lm-scrollbar-thin::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  .lm-scrollbar-thin::-webkit-scrollbar-thumb {
+    background-color: rgb(var(--lm-border-strong));
+    border-radius: 9999px;
+  }
+
+  .lm-scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+}
+
+@layer utilities {
+  .lm-no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .lm-no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+@keyframes lm-shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+@keyframes lm-garment-reveal {
+  from {
+    opacity: 0;
+    clip-path: inset(0 0 100% 0);
+  }
+  to {
+    opacity: 1;
+    clip-path: inset(0 0 0 0);
+  }
+}
