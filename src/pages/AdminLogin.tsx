@@ -17,8 +17,8 @@ const AdminLogin = () => {
   const onLogin = (e: React.FormEvent) => {
     e.preventDefault();
     if (!ADMIN_PASSWORD) {
-      setError("Missing VITE_ADMIN_PANEL_PASSWORD in env");
-      toast.error("Missing VITE_ADMIN_PANEL_PASSWORD in env");
+      setError("Admin access is not configured.");
+      toast.error("Admin access is not configured.");
       return;
     }
 
@@ -54,8 +54,7 @@ const AdminLogin = () => {
             <p className="mt-5 flex items-start gap-2 rounded-xl border border-warning/30 bg-warning-soft px-3.5 py-3 text-xs leading-relaxed text-warning">
               <AlertTriangle size={14} className="mt-0.5 shrink-0" aria-hidden />
               <span>
-                <code>VITE_ADMIN_PANEL_PASSWORD</code> is not set in <code>.env.local</code>, so
-                sign-in is disabled.
+                Admin access is not configured, so sign-in is disabled.
               </span>
             </p>
           ) : null}

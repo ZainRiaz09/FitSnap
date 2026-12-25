@@ -3,7 +3,7 @@ import { useAppSelector, useAppDispatch } from "../hooks";
 import { clearCart, type CartProduct } from "../features/cart/cartSlice";
 import { useNavigate } from "react-router-dom";
 import toast from "react-hot-toast";
-import { CreditCard, Lock, ShoppingBag, Truck } from "lucide-react";
+import { Lock, ShoppingBag, Truck } from "lucide-react";
 import customFetch from "../axios/custom";
 import { getAvailableStock } from "../utils/stock";
 import type { StoredOrder } from "../utils/orders";
@@ -63,12 +63,6 @@ const PAYMENT_OPTIONS = [
     description: "Pay the courier when your order arrives.",
     Icon: Truck,
   },
-  {
-    id: "bank",
-    label: "Card / bank transfer",
-    description: "Secure payment with your card details.",
-    Icon: CreditCard,
-  },
 ] as const;
 
 const Checkout = () => {
@@ -84,10 +78,6 @@ const Checkout = () => {
     emailAddress: "",
     address: "",
     city: "",
-    // Bank/Card Details
-    accountNumber: "",
-    expiryDate: "",
-    cvv: "",
   });
 
   const handleInputChange = (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -103,14 +93,6 @@ const Checkout = () => {
     if (productsInCart.length === 0) {
       toast.error("Bag is empty");
       return;
-    }
-
-    // Validation for Bank Transfer
-    if (paymentMethod === "bank") {
-      if (!formData.accountNumber || !formData.cvv || !formData.expiryDate) {
-        toast.error("Please fill all payment credentials");
-        return;
-      }
     }
 
     setIsSubmitting(true);
@@ -138,7 +120,7 @@ const Checkout = () => {
         await decrementCatalogStock(productsInCart);
 
         dispatch(clearCart());
-        toast.success("Payment processed securely");
+        toast.success("Order placed — pay cash on delivery");
         navigate("/order-confirmation", { state: { orderId } });
       } catch {
         toast.error("Could not save order. Is the API running (npm run dev:api)?");
@@ -151,7 +133,7 @@ const Checkout = () => {
   if (productsInCart.length === 0) {
     return (
       <>
-        <PageHeader eyebrow="Checkout" title="Secure checkout" />
+        <PageHeader eyebrow="Checkout" title="Checkout" />
         <Container className="py-14">
           <EmptyState
             icon={<ShoppingBag size={24} />}
@@ -173,8 +155,8 @@ const Checkout = () => {
     <>
       <PageHeader
         eyebrow="Checkout"
-        title="Secure checkout"
-        description="Shipping details and payment. Your information is encrypted in transit."
+        title="Checkout"
+        description="Shipping details and cash on delivery."
       />
 
       <Container className="py-10 sm:py-14">
@@ -293,62 +275,6 @@ const Checkout = () => {
                 })}
               </div>
 
-              {paymentMethod === "bank" ? (
-                <div className="mt-5 animate-fade-up rounded-xl border border-line bg-subtle p-4 sm:p-5">
-                  <div className="flex items-center justify-between gap-3">
-                    <h3 className="text-sm font-semibold">Card details</h3>
-                    <span className="flex items-center gap-1.5 text-2xs font-medium uppercase tracking-[0.08em] text-muted">
-                      <Lock size={12} aria-hidden />
-                      Encrypted
-                    </span>
-                  </div>
-
-                  <div className="mt-4 grid gap-4 sm:grid-cols-2">
-                    <Field label="Card / account number" required className="sm:col-span-2">
-                      {({ id }) => (
-                        <Input
-                          id={id}
-                          name="accountNumber"
-                          inputMode="numeric"
-                          autoComplete="cc-number"
-                          placeholder="1234 5678 9012 3456"
-                          required
-                          value={formData.accountNumber}
-                          onChange={handleInputChange}
-                        />
-                      )}
-                    </Field>
-                    <Field label="Expiry date" required>
-                      {({ id }) => (
-                        <Input
-                          id={id}
-                          name="expiryDate"
-                          autoComplete="cc-exp"
-                          placeholder="MM / YY"
-                          required
-                          value={formData.expiryDate}
-                          onChange={handleInputChange}
-                        />
-                      )}
-                    </Field>
-                    <Field label="CVV" required>
-                      {({ id }) => (
-                        <Input
-                          id={id}
-                          type="password"
-                          name="cvv"
-                          inputMode="numeric"
-                          autoComplete="cc-csc"
-                          placeholder="•••"
-                          required
-                          value={formData.cvv}
-                          onChange={handleInputChange}
-                        />
-                      )}
-                    </Field>
-                  </div>
-                </div>
-              ) : null}
             </Card>
 
             <Button
@@ -360,7 +286,7 @@ const Checkout = () => {
               leadingIcon={<Lock size={16} />}
               className="lg:hidden"
             >
-              Pay ${total.toFixed(2)}
+              Place order — ${total.toFixed(2)} on delivery
             </Button>
           </form>
 
@@ -415,11 +341,11 @@ const Checkout = () => {
                 loadingText="Processing…"
                 leadingIcon={<Lock size={16} />}
               >
-                Pay ${total.toFixed(2)}
+                Place order — ${total.toFixed(2)} on delivery
               </Button>
 
               <p className="mt-3 text-center text-xs text-muted">
-                By paying you agree to our terms and return policy.
+                Cash on delivery only. Card payments are not accepted yet.
               </p>
             </Card>
           </aside>

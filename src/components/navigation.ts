@@ -45,7 +45,6 @@ export const FOOTER_NAV: { title: string; items: NavItem[] }[] = [
       { label: "How it works", to: "/#how-it-works" },
       { label: "Why FitSnap", to: "/#features" },
       { label: "Customer stories", to: "/#testimonials" },
-      { label: "Admin panel", to: "/admin" },
     ],
   },
 ];
